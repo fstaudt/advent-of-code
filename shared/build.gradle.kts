@@ -11,8 +11,8 @@ testing {
     @Suppress("UnstableApiUsage")
     named<JvmTestSuite>("test") {
       useJUnitJupiter()
-      val junitVersion: String by project
-      val assertjVersion: String by project
+      val junitVersion = extra["junitVersion"]
+      val assertjVersion = extra["assertjVersion"]
       dependencies {
         implementation("org.junit.jupiter:junit-jupiter-api:${junitVersion}")
         implementation("org.assertj:assertj-core:${assertjVersion}")

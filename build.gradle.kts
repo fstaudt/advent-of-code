@@ -5,7 +5,7 @@ plugins {
     id("buildSrc.aoc")
 }
 
-val gradleWrapperVersion: String by project
+val gradleWrapperVersion = extra["gradleWrapperVersion"]
 tasks.wrapper {
-    gradleVersion = gradleWrapperVersion
+    gradleVersion = "$gradleWrapperVersion"
 }
