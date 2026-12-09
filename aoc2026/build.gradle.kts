@@ -9,6 +9,7 @@ repositories {
 
 dependencies {
   implementation(project(":shared"))
+  implementation("tools.aqua:z3-turnkey:4.14.1")
 }
 
 testing {
